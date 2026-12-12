@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aidauk.github.io/remont-kondicionerov/sitemap.xml
+Sitemap: https://remont-kondicionerov.uz/sitemap.xml
